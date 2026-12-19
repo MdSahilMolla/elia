@@ -176,6 +176,15 @@ const CONNECTORS: CatalogEntry[] = [
     homepage: 'https://huggingface.co/settings/mcp',
   },
   {
+    id: 'health-vietnam',
+    name: 'Health Vietnam',
+    description: '8-language evidence-based health reference, knowledge graph, and clinical calculators. No auth; read-only, non-diagnostic (do not send PHI).',
+    kind: 'connector',
+    url: 'https://healthvietnam.com/mcp',
+    noAuth: true,
+    homepage: 'https://github.com/healthvietnam/healthvietnam.com',
+  },
+  {
     id: 'github-remote',
     name: 'GitHub (hosted)',
     description: 'GitHub’s own hosted MCP server — no local process to run.',
